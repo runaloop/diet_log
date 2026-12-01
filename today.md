@@ -1,1 +1,1 @@
-diaries/2026/11/30.md
+diaries/2026/12/01.md
